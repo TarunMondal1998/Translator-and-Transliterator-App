@@ -1,0 +1,7 @@
+streamlit
+pandas
+langdetect
+deep-translator
+transliterate
+unidecode
+openpyxl
